@@ -1,1 +1,3 @@
-Welcome to the be-was-neon wiki!
+# Masters_BE : Web Server 구현
+
+**WAS 만들기 미션을 진행하며, 요구사항을 구현하기 위해 필요했던 것들을 공부해 정리했습니다.**
